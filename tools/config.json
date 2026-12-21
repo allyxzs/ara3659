@@ -1,0 +1,33 @@
+{
+ "n": 3659,
+ "name": "Neighborhoods & Districts Field Practice Coach",
+ "function": "plans a gentle field-practice routine for district walks: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#fb7185",
+ "layout": "grid",
+ "port": 36590,
+ "defaults": [
+  3.0,
+  40.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.0,
+  24.0,
+  30.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\"/><rect x=\"64\" y=\"16\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".6\"/><rect x=\"16\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".45\"/><rect x=\"64\" y=\"64\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#fb7185\" opacity=\".8\"/></svg>"
+}
